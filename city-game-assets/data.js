@@ -2,10 +2,10 @@
 window.CityGameData = (() => {
   'use strict';
   const cities = {
-    tokyo: {name:'Токио', icon:'✿', lesson:'Социальные связи, самостоятельность и поддержка на разных этапах жизни.', url:'tokyo.html'},
-    beijing: {name:'Пекин', icon:'▦', lesson:'Мегарегион, разные типы территорий и связь транспорта с развитием города.', url:'beijing.html'},
-    singapore: {name:'Сингапур', icon:'◈', lesson:'Полная поездка от двери до двери, интегрированные узлы и транспорт для всех.', url:'index.html'},
-    hongkong: {name:'Гонконг', icon:'≋', lesson:'Связность и повседневная доступность при пространственных ограничениях.', url:'hongkong.html'}
+    tokyo: {name:'Токио', icon:'✿', lesson:'Социальные связи, самостоятельность и поддержка на разных этапах жизни.', url:'https://undine-su-menulio.github.io/tokyo-social-strategy/'},
+    beijing: {name:'Пекин', icon:'▦', lesson:'Мегарегион, разные типы территорий и связь транспорта с развитием города.', url:'https://undine-su-menulio.github.io/beijing-transport-strategy/'},
+    singapore: {name:'Сингапур', icon:'◈', lesson:'Полная поездка от двери до двери, интегрированные узлы и транспорт для всех.', url:'https://undine-su-menulio.github.io/singapore_transport_strategy/'},
+    hongkong: {name:'Гонконг', icon:'≋', lesson:'Связность и повседневная доступность при пространственных ограничениях.', url:'https://undine-su-menulio.github.io/hongkong-transport-strategy/'}
   };
   const refs = {
     tcare:['Токио · наблюдение за благополучием пожилых','https://www.fukushi.metro.tokyo.lg.jp/kourei/jiritsu_shien/mimamori_soudan'],
