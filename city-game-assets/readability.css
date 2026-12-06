@@ -1,0 +1,48 @@
+/* Минимум 12 px для служебного текста, 13–14 px для чтения и выбора. */
+.brand,.brand-game,nav,.header-passport,.eyebrow,.hero-note,.pill,
+.game-card .card-number,.completion-stamp,.game-card-bottom span,
+.stamp,.button.small,.text-button,.game-toolbar a,.round-meta,
+.city-tag,.choice small,.journey span,.plot small,.built-item,
+.board-title,.practice .city-tag,.practice-price,.metric-head,
+.installed-list button,.feedback .source-links,.review-list a,
+.source-card a,.site-footer,.quarter-motion-note{font-size:12px!important}
+
+.small-note,.storage-note,.section-heading p,.game-card p,.game-card-bottom a,
+.passport p,.game-head p,.hint-row small,.clue.locked,.feedback p,
+.practice,.practice strong,.practice small,.combo-list,.selected-hint,
+.installed-list,.suitcase-count,.rule-key,.result-lesson,.review-list li,
+.source-card p,.source-card li,.empty-note,.quarter-captions{font-size:13px!important}
+
+.hero .lead,.choice,.scene p,.mission p,.event p,.result>p,
+.button,.plot-name,.budget{font-size:14px!important}
+
+.practice{min-height:200px;line-height:1.8}
+.practice-list{gap:12px}
+.game-card{min-height:350px}
+.game-card-bottom{flex-wrap:wrap}
+.choice{line-height:1.8}
+.quarter-stage{overflow:auto}
+.quarter-stage svg{min-width:620px}
+.quarter-plot-name{font-size:20px}
+.quarter-mini-label{font-size:16px}
+
+@media(max-width:1050px){.practice-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .header-inner{gap:12px;flex-wrap:wrap}
+  nav{flex-wrap:wrap;gap:12px}
+  .game-grid{grid-template-columns:1fr}
+  .game-card,.game-card:last-child{grid-column:auto;min-height:290px}
+  .game-card-bottom{flex-direction:row;align-items:center}
+  .practice{min-height:215px}
+  .metrics{grid-template-columns:1fr}
+  .journey{gap:8px}
+  .quarter-heading .actions{flex-wrap:wrap}
+  .site-footer{gap:16px}
+}
+@media(max-width:420px){
+  .practice-list,.city-choices{grid-template-columns:1fr}
+  .practice{min-height:0;padding:17px}
+  .practice[aria-pressed="true"]{padding:16px}
+  .board-grid{grid-template-columns:1fr}
+  .plot{min-height:135px}
+}

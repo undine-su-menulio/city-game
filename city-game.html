@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d7a6d">
+  <meta name="description" content="Пять коротких образовательных игр о Токио, Пекине, Сингапуре и Гонконге: угадывайте, проживайте истории, стройте квартал и собирайте идеи.">
+  <title>Город в игре — пять приключений · Город ближе</title>
+  <link rel="stylesheet" href="city-game-assets/game.css">
+  <link rel="stylesheet" href="city-game-assets/readability.css">
+  <script src="city-game-assets/data.js" defer></script>
+  <script src="city-game-assets/quarter.js" defer></script>
+  <script src="city-game-assets/game.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#app">Перейти к играм</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="#home"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>ГОРОД БЛИЖЕ <span class="brand-divider">/</span><span class="brand-game">в игре</span></a>
+    <nav aria-label="Главное меню"><a href="#home">Все игры</a><a href="#sources">О материалах</a><span class="header-passport" id="header-passport">0 / 5 пройдено</span></nav>
+  </div></header>
+  <main id="app" tabindex="-1"><noscript><section class="noscript"><h1>Для игр нужен JavaScript</h1><p>Включите JavaScript в браузере. Регистрация, установка приложений и доступ к серверу для игры не нужны.</p><p><a href="tokyo.html">Токио</a> · <a href="beijing.html">Пекин</a> · <a href="index.html">Сингапур</a> · <a href="hongkong.html">Гонконг</a></p></section></noscript></main>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <footer class="site-footer"><span>Не зубрить. Пробовать. Понимать.</span><a href="https://gorodaschool.ru/world-leading-cities-course" target="_blank" rel="noopener noreferrer">Курс «Стратегии мировых городов» ↗</a><div class="footer-contacts">Мария Казакова <span aria-hidden="true">•</span> <a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a> <span aria-hidden="true">•</span> <a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">Telegram: @oilunem</a></div></footer>
+  <dialog id="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Начать заново?</h2><p id="reset-description"></p><div class="actions"><button class="button secondary" id="reset-cancel" type="button">Отмена</button><button class="button" id="reset-confirm" type="button">Начать заново</button></div></dialog>
+</body>
+</html>
